@@ -21,11 +21,16 @@ Tous mes projets et retours d'expérience, avec un article pour chacun : **[mon 
 
 ## 🧰 Compétences
 
-- **Langages** : Python, C#, Kotlin, SQL, TypeScript
-- **Data** : Databricks, dbt, Airflow, Spark, PostgreSQL, qualité de données
-- **Cloud & DevOps** : Azure (Functions, AI), Google Cloud (Cloud Run), Docker, Terraform, GitHub Actions
-- **IA** : intégration de LLM, Azure AI / Document AI, agents (Claude Code), RAG
-- **Management** : équipes onshore / offshore, Agile, cadrage et spécifications métier
+**Expérience professionnelle**
+
+- **Software Engineering** : C# / .NET, Python, Angular / TypeScript, API REST, FastAPI, tests unitaires, composants réutilisables
+- **Data & IA** : Databricks, PySpark, qualité de données, ETL, LLM Azure OpenAI, Document Intelligence, Claude Code
+- **Cloud & DevOps** : Azure (Functions, Key Vault), GCP, Docker, CI/CD, Azure DevOps, GitHub, SQL Server, Oracle, PostgreSQL
+- **Management & Delivery** : équipes internationales, Agile / Scrum, backlog, mentorat, recrutement, Business Analysis, budget, SOX / RGPD
+
+**Formation Data Engineer (Liora)** : Airflow, dbt, Kafka, Snowflake, Kubernetes, MLflow
+
+**Découvert en projets personnels, sans expérience professionnelle** : Kotlin, Spring Boot, React
 
 ## 📫 Me retrouver
 
