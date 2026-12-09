@@ -21,11 +21,16 @@ All my projects and lessons learned, each with an article: **[my portfolio](http
 
 ## 🧰 Skills
 
-- **Languages**: Python, C#, Kotlin, SQL, TypeScript
-- **Data**: Databricks, dbt, Airflow, Spark, PostgreSQL, data quality
-- **Cloud & DevOps**: Azure (Functions, AI), Google Cloud (Cloud Run), Docker, Terraform, GitHub Actions
-- **AI**: LLM integration, Azure AI / Document AI, agents (Claude Code), RAG
-- **Management**: onshore / offshore teams, Agile, scoping and business specifications
+**Professional experience**
+
+- **Software Engineering**: C# / .NET, Python, Angular / TypeScript, REST APIs, FastAPI, unit testing, reusable components
+- **Data & AI**: Databricks, PySpark, data quality, ETL, Azure OpenAI LLMs, Document Intelligence, Claude Code
+- **Cloud & DevOps**: Azure (Functions, Key Vault), GCP, Docker, CI/CD, Azure DevOps, GitHub, SQL Server, Oracle, PostgreSQL
+- **Management & Delivery**: international teams, Agile / Scrum, backlog, mentoring, hiring, Business Analysis, budget, SOX / GDPR
+
+**Data Engineer training (Liora)**: Airflow, dbt, Kafka, Snowflake, Kubernetes, MLflow
+
+**Explored in personal projects, no professional experience**: Kotlin, Spring Boot, React
 
 ## 📫 Find me
 
