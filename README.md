@@ -1,3 +1,5 @@
+<sub>🇫🇷 Français · 🇬🇧 [English version](README.en.md)</sub>
+
 # Bonjour, je suis Hervé Cyr 👋
 
 **Engineering Manager · Tech Lead — Software, Data & IA**
