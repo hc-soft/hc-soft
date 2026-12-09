@@ -1,0 +1,32 @@
+<sub>🇫🇷 [Version française](README.md) · 🇬🇧 English</sub>
+
+# Hi, I'm Hervé Cyr 👋
+
+**Engineering Manager · Tech Lead — Software, Data & AI**
+
+28 years of building software and data platforms, including more than 20 at Worldpanel (formerly Kantar): developer, software engineer, IT manager, then Engineering Manager of an international team (France, Portugal, India), and now Tech Expert on the global software and cloud platform.
+
+Engineer from Polytech Nantes and Data Engineer certified by Liora (SEP26 cohort, RNCP level 7), I use this GitHub account to **learn by building**: each repository is a concrete, documented project, often built by steering AI agents (Claude Code) the way I would lead a team.
+
+## 🛠️ Projects
+
+| Project | In short | Stack |
+| --- | --- | --- |
+| [liora-data-engineer-sep26-projet](https://github.com/hc-soft/liora-data-engineer-sep26-projet) | Predict before take-off whether a flight to Paris will land more than 15 minutes late: an end-to-end data platform | Python, PostgreSQL, dbt, Airflow, Spark, XGBoost, FastAPI, GCP, Terraform |
+| [Async-FastAPI-poc](https://github.com/hc-soft/Async-FastAPI-poc) | Fully asynchronous multi-tenant REST API, with long-running jobs in the background | FastAPI, async SQLAlchemy, PostgreSQL, Cloud Run, Cloud Tasks |
+| [kotlin-api-poc](https://github.com/hc-soft/kotlin-api-poc) | Learning Kotlin and Spring Boot by comparison: every concept annotated with its C# equivalent | Kotlin, Spring Boot 4, PostgreSQL, Flyway, JUnit, MockK |
+| OpenFinance360 *(public soon)* | Self-hosted web app to track personal investments; first version designed and coded with Claude Code in 4 hours | Kotlin, Spring Boot, React, PostgreSQL, Docker |
+
+All my projects and lessons learned, each with an article: **[my portfolio](https://marbled-hiss-0b2.notion.site/431867e76f4e814c9c2ffd850b19fde8)**.
+
+## 🧰 Skills
+
+- **Languages**: Python, C#, Kotlin, SQL, TypeScript
+- **Data**: Databricks, dbt, Airflow, Spark, PostgreSQL, data quality
+- **Cloud & DevOps**: Azure (Functions, AI), Google Cloud (Cloud Run), Docker, Terraform, GitHub Actions
+- **AI**: LLM integration, Azure AI / Document AI, agents (Claude Code), RAG
+- **Management**: onshore / offshore teams, Agile, scoping and business specifications
+
+## 📫 Find me
+
+[LinkedIn](https://www.linkedin.com/in/herv%C3%A9-cyr-62934a169/) · [Portfolio](https://marbled-hiss-0b2.notion.site/431867e76f4e814c9c2ffd850b19fde8)
