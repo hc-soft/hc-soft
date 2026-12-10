@@ -15,7 +15,7 @@ Ingénieur Polytech Nantes et Data Engineer certifié par Liora (promotion SEP26
 | [liora-data-engineer-sep26-projet](https://github.com/hc-soft/liora-data-engineer-sep26-projet) | Prédire avant le décollage si un vol vers Paris arrivera avec plus de 15 min de retard : plateforme data de bout en bout | Python, PostgreSQL, dbt, Airflow, Spark, XGBoost, FastAPI, GCP, Terraform |
 | [Async-FastAPI-poc](https://github.com/hc-soft/Async-FastAPI-poc) | API REST multi-clients entièrement asynchrone, avec traitements longs en tâche de fond | FastAPI, SQLAlchemy async, PostgreSQL, Cloud Run, Cloud Tasks |
 | [kotlin-api-poc](https://github.com/hc-soft/kotlin-api-poc) | Apprendre Kotlin et Spring Boot en comparant : chaque notion commentée avec son équivalent C# | Kotlin, Spring Boot 4, PostgreSQL, Flyway, JUnit, MockK |
-| OpenFinance360 *(bientôt public)* | Application web auto-hébergée de suivi de patrimoine, première version conçue et codée avec Claude Code en 4 heures | Kotlin, Spring Boot, React, PostgreSQL, Docker |
+| [OpenFinance360](https://github.com/hc-soft/openfinance360) | Application web auto-hébergée de suivi de patrimoine, première version conçue et codée avec Claude Code en 4 heures | Kotlin, Spring Boot, React, PostgreSQL, Docker |
 
 Tous mes projets et retours d'expérience, avec un article pour chacun : **[mon portfolio](https://marbled-hiss-0b2.notion.site/431867e76f4e81f1b0a0ca7dc293b943)**.
 
