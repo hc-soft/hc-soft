@@ -6,7 +6,7 @@
 
 28 years of building software and data platforms, including more than 20 at Worldpanel (formerly Kantar): developer, software engineer, IT manager, then Engineering Manager of an international team (France, Portugal, India), and now Tech Expert on the global software and cloud platform.
 
-Engineer from Polytech Nantes, trained as a Data Engineer at Liora (SEP26 cohort, RNCP level 7 qualification: 2 of 4 modules validated), I use this GitHub account to **learn by building**: each repository is a concrete, documented project, often built by steering AI agents (Claude Code) the way I would lead a team.
+Engineer from Polytech Nantes, trained as a Data Engineer at Liora (SEP26 cohort, RNCP level 7 qualification: 2 of 4 skill blocks validated), I use this GitHub account to **learn by building**: each repository is a concrete, documented project, often built by steering AI agents (Claude Code) the way I would lead a team.
 
 ## 🛠️ Projects
 
