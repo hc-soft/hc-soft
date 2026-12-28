@@ -6,7 +6,7 @@
 
 28 ans d'expérience à construire des logiciels et des plateformes de données, dont plus de 20 ans chez Worldpanel (ex-Kantar) : développeur, ingénieur d'études, responsable SI, puis Engineering Manager d'une équipe internationale (France, Portugal, Inde) et aujourd'hui Tech Expert sur la plateforme logicielle et cloud.
 
-Ingénieur Polytech Nantes et Data Engineer certifié par Liora (promotion SEP26, RNCP 7), j'utilise ce compte GitHub pour **apprendre en construisant** : chaque dépôt est un projet concret, documenté, souvent réalisé en pilotant des agents IA (Claude Code) comme je piloterais une équipe.
+Ingénieur Polytech Nantes, formé au métier de Data Engineer chez Liora (promotion SEP26, titre RNCP 7 : 2 blocs sur 4 validés), j'utilise ce compte GitHub pour **apprendre en construisant** : chaque dépôt est un projet concret, documenté, souvent réalisé en pilotant des agents IA (Claude Code) comme je piloterais une équipe.
 
 ## 🛠️ Projets
 
